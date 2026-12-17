@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Taniya Gupta's personal portfolio showcasing web development, programming and DevOps skills and projects.">
+
+    <title>Taniya Gupta | Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- BACKGROUND EFFECTS -->
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+    <div class="cursor-glow"></div>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                Taniya<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact" class="nav-contact">Contact ↗</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- ================= HOME / HERO ================= -->
+
+        <section class="hero section" id="home">
+
+            <div class="container hero-container">
+
+                <div class="hero-content reveal">
+
+                    <div class="availability">
+                        <span class="status-dot"></span>
+                        Open to Internship Opportunities
+                    </div>
+
+                    <p class="hero-intro">HELLO, I'M</p>
+
+                    <h1>
+                        Taniya <span>Gupta</span>
+                    </h1>
+
+                    <h2 class="hero-role">
+                        I'm a <span id="typingText"></span><span class="typing-cursor">|</span>
+                    </h2>
+
+                    <p class="hero-description">
+                        A Computer Science student passionate about
+                        building creative web experiences, exploring
+                        new technologies and learning how things work.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            Explore My Work ↗
+                        </a>
+
+                        <a href="#contact" class="btn btn-outline">
+                            Let's Connect
+                        </a>
+                    </div>
+
+                    <div class="hero-socials">
+                        <a href="https://github.com/taniyagupta14" target="_blank" rel="noopener noreferrer">
+                            GitHub ↗
+                        </a>
+
+                        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                            LinkedIn ↗
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <div class="hero-visual reveal">
+
+                    <div class="avatar-orbit orbit-one"></div>
+                    <div class="avatar-orbit orbit-two"></div>
+
+                    <div class="avatar-card">
+                        <div class="avatar">
+                            TG
+                        </div>
+
+                        <div class="avatar-name">
+                            <h3>Taniya Gupta</h3>
+                            <p>Developer in Progress ✨</p>
+                        </div>
+                    </div>
+
+                    <div class="floating-tag tag-one">
+                        <span>💗</span> Creative Mind
+                    </div>
+
+                    <div class="floating-tag tag-two">
+                        <span>💻</span> Tech Explorer
+                    </div>
+
+                    <div class="floating-tag tag-three">
+                        <span>🚀</span> Always Learning
+                    </div>
+
+                </div>
+
+            </div>
+
+            <a href="#about" class="scroll-down">
+                Scroll to explore ↓
+            </a>
+
+        </section>
+
+
+        <!-- ================= ABOUT ================= -->
+
+        <section class="about section" id="about">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="section-label">GET TO KNOW ME</p>
+                    <h2>About <span>Me</span></h2>
+                    <p>A little introduction about who I am.</p>
+                </div>
+
+
+                <div class="about-grid">
+
+                    <div class="about-card about-main reveal">
+
+                        <span class="card-number">01 / ABOUT</span>
+
+                        <h3>Turning curiosity into creativity.</h3>
+
+                        <p>
+                            I'm Taniya Gupta, a B.Sc. Computer Science
+                            student who enjoys exploring the world of
+                            technology and development.
+                        </p>
+
+                        <p>
+                            I have an interest in Web Development and
+                            DevOps. I enjoy learning programming,
+                            building projects and experimenting with
+                            different technologies.
+                        </p>
+
+                        <p>
+                            My goal is to improve my technical skills,
+                            gain practical experience and grow into
+                            a confident developer.
+                        </p>
+
+                    </div>
+
+
+                    <div class="about-card about-info reveal">
+
+                        <span class="card-number">02 / QUICK INFO</span>
+
+                        <div class="info-item">
+                            <span>NAME</span>
+                            <h4>Taniya Gupta</h4>
+                        </div>
+
+                        <div class="info-item">
+                            <span>EDUCATION</span>
+                            <h4>B.Sc. Computer Science</h4>
+                        </div>
+
+                        <div class="info-item">
+                            <span>INTERESTS</span>
+                            <h4>Web Development & DevOps</h4>
+                        </div>
+
+                        <div class="info-item">
+                            <span>LOOKING FOR</span>
+                            <h4>Internship Opportunities</h4>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SKILLS ================= -->
+
+
+        <section class="skills section" id="skills">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="section-label">MY TECH STACK</p>
+                    <h2>Skills & <span>Technologies</span></h2>
+                    <p>Technologies I'm learning and working with.</p>
+                </div>
+
+                <!-- SKILL FILTERS -->
+                <div class="filter-buttons skill-filters reveal">
+
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="frontend">Frontend</button>
+                    <button class="filter-btn" data-filter="programming">Programming</button>
+                    <button class="filter-btn" data-filter="backend">Backend & Database</button>
+                    <button class="filter-btn" data-filter="devops">DevOps & Cloud</button>
+                    <button class="filter-btn" data-filter="tools">Tools</button>
+
+                </div>
+
+                <!-- SKILL CARDS -->
+                <div class="skills-grid">
+
+                    <!-- FRONTEND -->
+
+                    <div class="skill-card reveal" data-category="frontend">
+                        <div class="skill-top">
+                            <span class="skill-icon">🌐</span>
+                            <span class="skill-level">100%</span>
+                        </div>
+                        <h3>HTML</h3>
+                        <p>Web Structure</p>
+                        <div class="skill-progress">
+                            <span style="width:100%"></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal" data-category="frontend">
+                        <div class="skill-top">
+                            <span class="skill-icon">🎨</span>
+                            <span class="skill-level">100%</span>
+                        </div>
+                        <h3>CSS</h3>
+                        <p>Web Styling</p>
+                        <div class="skill-progress">
+                            <span style="width:100%"></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal" data-category="frontend">
+                        <div class="skill-top">
+                            <span class="skill-icon">⚡</span>
+                            <span class="skill-level">80%</span>
+                        </div>
+                        <h3>JavaScript</h3>
+                        <p>Interactive Websites</p>
+                        <div class="skill-progress">
+                            <span style="width:80%"></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal" data-category="frontend">
+                        <div class="skill-top">
+                            <span class="skill-icon">⚛️</span>
+                            <span class="skill-level">50%</span>
+                        </div>
+                        <h3>React</h3>
+                        <p>Frontend Library</p>
+                        <div class="skill-progress">
+                            <span style="width:50%"></span>
+                        </div>
+                    </div>
+
+                    <!-- PROGRAMMING -->
+
+                    <div class="skill-card reveal" data-category="programming">
+                        <div class="skill-top">
+                            <span class="skill-icon">🐍</span>
+                            <span class="skill-level">90%</span>
+                        </div>
+                        <h3>Python</h3>
+                        <p>Programming</p>
+                        <div class="skill-progress">
+                            <span style="width:90%"></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal" data-category="programming">
+                        <div class="skill-top">
+                            <span class="skill-icon">©️</span>
+                            <span class="skill-level">100%</span>
+                        </div>
+                        <h3>C</h3>
+                        <p>Programming</p>
+                        <div class="skill-progress">
+                            <span style="width:100%"></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal" data-category="programming">
+                        <div class="skill-top">
+                            <span class="skill-icon">➕</span>
+                            <span class="skill-level">70%</span>
+                        </div>
+                        <h3>C++</h3>
+                        <p>Programming</p>
+                        <div class="skill-progress">
+                            <span style="width:70%"></span>
+                        </div>
+                    </div>
+
+                    <!-- BACKEND & DATABASE -->
+
+                    <div class="skill-card reveal" data-category="backend">
+                        <div class="skill-top">
+                            <span class="skill-icon">🟢</span>
+                            <span class="skill-level">Learning</span>
+                        </div>
+                        <h3>Node.js</h3>
+                        <p>Backend Development</p>
+                        <div class="skill-progress learning">
+                            <span></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal" data-category="backend">
+                        <div class="skill-top">
+                            <span class="skill-icon">🗄️</span>
+                            <span class="skill-level">Learning</span>
+                        </div>
+                        <h3>SQL</h3>
+                        <p>Database Management</p>
+                        <div class="skill-progress learning">
+                            <span></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal" data-category="backend">
+                        <div class="skill-top">
+                            <span class="skill-icon">🍃</span>
+                            <span class="skill-level">70%</span>
+                        </div>
+                        <h3>MongoDB</h3>
+                        <p>NoSQL Database</p>
+                        <div class="skill-progress">
+                            <span style="width:70%"></span>
+                        </div>
+                    </div>
+
+                    <!-- DEVOPS & CLOUD -->
+
+                    <div class="skill-card reveal" data-category="devops">
+                        <div class="skill-top">
+                            <span class="skill-icon">🐧</span>
+                            <span class="skill-level">Learning</span>
+                        </div>
+                        <h3>Linux</h3>
+                        <p>Operating System</p>
+                        <div class="skill-progress learning">
+                            <span></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal" data-category="devops">
+                        <div class="skill-top">
+                            <span class="skill-icon">🌐</span>
+                            <span class="skill-level">Learning</span>
+                        </div>
+                        <h3>Networking</h3>
+                        <p>Computer Networks</p>
+                        <div class="skill-progress learning">
+                            <span></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal" data-category="devops">
+                        <div class="skill-top">
+                            <span class="skill-icon">☁️</span>
+                            <span class="skill-level">Learning</span>
+                        </div>
+                        <h3>AWS</h3>
+                        <p>Cloud Computing</p>
+                        <div class="skill-progress learning">
+                            <span></span>
+                        </div>
+                    </div>
+
+                    <!-- TOOLS -->
+
+                    <div class="skill-card reveal" data-category="tools">
+                        <div class="skill-top">
+                            <span class="skill-icon">🔀</span>
+                            <span class="skill-level">Learning</span>
+                        </div>
+                        <h3>Git</h3>
+                        <p>Version Control</p>
+                        <div class="skill-progress learning">
+                            <span></span>
+                        </div>
+                    </div>
+
+                    <div class="skill-card reveal" data-category="tools">
+                        <div class="skill-top">
+                            <span class="skill-icon">🐙</span>
+                            <span class="skill-level">90%</span>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p>Code Hosting</p>
+                        <div class="skill-progress">
+                            <span style="width:90%"></span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ================= PROJECTS ================= -->
+
+        <section class="projects section" id="projects">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="section-label">MY WORK</p>
+                    <h2>Featured <span>Projects</span></h2>
+                    <p>A collection of projects I've worked on.</p>
+                </div>
+
+
+                <!-- PROJECT FILTERS -->
+
+                <div class="filter-buttons project-filters reveal">
+
+                    <button class="filter-btn active" data-filter="all">
+                        All Projects
+                    </button>
+
+                    <button class="filter-btn" data-filter="frontend">
+                        Frontend
+                    </button>
+
+                    <button class="filter-btn" data-filter="fullstack">
+                        Full Stack
+                    </button>
+
+                    <button class="filter-btn" data-filter="devops">
+                        DevOps
+                    </button>
+
+                </div>
+
+
+                <!-- PROJECT CARDS -->
+
+                <div class="projects-grid">
+
+
+                    <!-- IAM PROJECT -->
+
+
+
+                    <article class="project-card reveal" data-category="fullstack">
+
+                        <div class="project-art iam-art">
+                            <span class="project-number">01</span>
+                            <div class="project-symbol">🔐</div>
+                            <span class="project-art-label">IDENTITY & ACCESS MANAGEMENT</span>
+                        </div>
+
+
+                        <div class="project-content">
+
+                            <span class="project-type">FULL STACK PROJECT</span>
+
+                            <h3>My IAM System</h3>
+
+                            <p>
+                                A web-based Identity and Access Management system
+                                developed to manage user authentication, roles,
+                                and access permissions.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                                <span>Node.js</span>
+                                <span>Express.js</span>
+                                <span>MongoDB</span>
+                            </div>
+
+                            <button class="project-open" data-project="iam">
+                                View Details ↗
+                            </button>
+
+                        </div>
+
+
+                    </article>
+
+
+
+
+                    <!-- AMAZON CLONE -->
+
+                    <article class="project-card reveal" data-category="frontend">
+
+                        <div class="project-art amazon-art">
+                            <span class="project-number">02</span>
+                            <div class="project-symbol">🛒</div>
+                            <span class="project-art-label">ONLINE SHOPPING UI</span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-type">FRONTEND PROJECT</span>
+
+                            <h3>Amazon Clone</h3>
+
+                            <p>
+                                A frontend recreation of an Amazon-style
+                                shopping homepage using HTML and CSS.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>Responsive Design</span>
+                            </div>
+
+                            <button class="project-open" data-project="amazon">
+                                View Details ↗
+                            </button>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- PORTFOLIO -->
+
+                    <article class="project-card reveal" data-category="frontend">
+
+                        <div class="project-art portfolio-art">
+                            <span class="project-number">03</span>
+                            <div class="project-symbol">✨</div>
+                            <span class="project-art-label">PERSONAL BRAND</span>
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-type">PERSONAL PROJECT</span>
+
+                            <h3>Personal Portfolio</h3>
+
+                            <p>
+                                A responsive personal website to showcase
+                                my skills, projects, education and
+                                development journey.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <button class="project-open" data-project="portfolio">
+                                View Details ↗
+                            </button>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SERVICES ================= -->
+
+        <section class="services section" id="services">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="section-label">WHAT I EXPLORE</p>
+                    <h2>My Areas of <span>Interest</span></h2>
+                    <p>Things I enjoy learning and working on.</p>
+                </div>
+
+
+                <div class="services-grid">
+
+                    <div class="service-card reveal">
+                        <span class="service-icon">💻</span>
+                        <h3>Web Development</h3>
+                        <p>
+                            Creating responsive and user-friendly
+                            websites using modern web technologies.
+                        </p>
+                    </div>
+
+
+                    <div class="service-card reveal">
+                        <span class="service-icon">⚙️</span>
+                        <h3>Backend Development</h3>
+                        <p>
+                            Exploring server-side development,
+                            APIs and database management.
+                        </p>
+                    </div>
+
+
+                    <div class="service-card reveal">
+                        <span class="service-icon">☁️</span>
+                        <h3>DevOps & Cloud</h3>
+                        <p>
+                            Learning Linux, networking, cloud
+                            technologies and deployment workflows.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= EDUCATION ================= -->
+
+        <section class="education section" id="education">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="section-label">MY JOURNEY</p>
+                    <h2>Education & <span>Learning</span></h2>
+                    <p>My academic background and technical journey.</p>
+                </div>
+
+
+                <div class="education-card reveal">
+
+                    <div class="education-icon">🎓</div>
+
+                    <div class="education-content">
+                        <span class="education-date">CURRENT EDUCATION</span>
+
+                        <h3>Bachelor of Science in Computer Science</h3>
+
+                        <p>
+                            Pune Vidyarthi Griha's College of Science
+                            and Technology
+                        </p>
+
+                        <span class="education-status">
+                            Undergraduate Student
+                        </span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= RESUME ================= -->
+
+        <section class="resume section" id="resume">
+
+            <div class="container">
+
+                <div class="resume-card reveal">
+
+                    <div class="resume-content">
+                        <p class="section-label">MY RESUME</p>
+
+                        <h2>Want to know more <span>about me?</span></h2>
+
+                        <p>
+                            Take a look at my resume for my education,
+                            skills and project experience.
+                        </p>
+
+                        <a href="assets/Taniya-Gupta-Resume.pdf" class="btn btn-primary" download>
+                            Download Resume ↓
+                        </a>
+                    </div>
+
+                    <div class="resume-icon">📄</div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= CONTACT ================= -->
+
+        <section class="contact section" id="contact">
+
+            <div class="container">
+
+                <div class="section-heading reveal">
+                    <p class="section-label">LET'S CONNECT</p>
+                    <h2>Get In <span>Touch</span></h2>
+                    <p>
+                        Have an opportunity or just want to say hello?
+                        My inbox is open!
+                    </p>
+                </div>
+
+
+                <div class="contact-grid">
+
+
+                    <!-- CONTACT INFORMATION -->
+
+                    <div class="contact-info reveal">
+
+                        <h3>Let's talk about something great.</h3>
+
+                        <p>
+                            I'm open to internship opportunities,
+                            collaborations and conversations about
+                            technology.
+                        </p>
+
+
+                        <div class="contact-detail">
+                            <span class="contact-detail-icon">📧</span>
+
+                            <div>
+                                <span>EMAIL</span>
+                                <a href="mailto:taniyagupta7687@gmail.com">
+                                    Send me an email
+                                </a>
+                            </div>
+                        </div>
+
+
+                        <div class="contact-detail">
+                            <span class="contact-detail-icon">💻</span>
+
+                            <div>
+                                <span>GITHUB</span>
+                                <a href="https://github.com/taniyagupta14" target="_blank" rel="noopener noreferrer">
+                                    github.com/taniyagupta14
+                                </a>
+                            </div>
+                        </div>
+
+
+                        <div class="contact-detail">
+                            <span class="contact-detail-icon">💼</span>
+
+                            <div>
+                                <span>LINKEDIN</span>
+                                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">
+                                    Connect with me
+                                </a>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- CONTACT FORM -->
+
+                    <div class="contact-form-card reveal">
+
+
+                        <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+                            <!-- Replace with your actual Web3Forms Access Key -->
+                            <input type="hidden" name="access_key" value="45102cf6-9ef5-4d08-8cf7-29bd92414f9d">
+
+                            <input type="hidden" name="subject" value="New Portfolio Contact Message">
+
+                            <input type="hidden" name="from_name" value="Taniya Gupta Portfolio">
+
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="visitor_subject">Subject</label>
+                                <input type="text" id="visitor_subject" name="visitor_subject"
+                                    placeholder="What is this about?" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Write your message here..."
+                                    required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                Send Message <span>↗</span>
+                            </button>
+
+                            <p class="form-note">
+                                Your message will be sent securely through Web3Forms.
+                            </p>
+                        </form>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= PROJECT DETAILS DIALOG ================= -->
+
+    <dialog id="projectDialog" class="project-dialog">
+
+        <div class="dialog-content">
+
+            <button id="dialogClose" class="dialog-close" aria-label="Close project details">
+                &times;
+            </button>
+
+            <p id="dialogType" class="project-type"></p>
+
+            <h2 id="dialogTitle"></h2>
+
+            <p id="dialogDescription"></p>
+
+            <div id="dialogTags" class="project-tags"></div>
+
+            <div class="dialog-actions">
+
+                <a id="dialogGithub" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                    GitHub ↗
+                </a>
+
+                <a id="dialogDemo" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                    Live Demo ↗
+                </a>
+
+            </div>
+
+        </div>
+
+    </dialog>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="container footer-container">
+
+            <a href="#home" class="logo">
+                Taniya<span>.</span>
+            </a>
+
+            <p>
+                Designed & built with 💗 by Taniya Gupta
+            </p>
+
+            <p class="copyright">
+                © <span id="year"></span> Taniya Gupta. All rights reserved.
+            </p>
+
+            <a href="#home" class="back-to-top">
+                Back to top ↑
+            </a>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
